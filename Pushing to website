@@ -1,0 +1,25 @@
+
+how does my team work on  a website code or workspace and get it to push back to the website
+Copilot said: To collaborate with your team on website
+To collaborate with your team on website code and update the live website, you can follow these steps:
+
+Version Control with Git & GitHub:
+
+Store your website’s code in a Git repository, ideally hosted on GitHub. This allows multiple people to work on the codebase, track changes, and avoid conflicts.
+Team members clone the repo, create branches for features or fixes, and push changes back to GitHub.
+Collaboration Workflow:
+
+Use pull requests to review and merge changes. Assign reviewers for code quality and correctness.
+Automated Deployment:
+
+Connect your GitHub repository to a deployment platform (e.g., Vercel, Netlify, GitHub Pages, AWS, Azure).
+Set up automated deployment (CI/CD) so that when code is merged to a branch like main or production, the website is rebuilt and published automatically.
+This means every code update pushed to the designated branch will update the live website.
+Summary Workflow:
+
+Local development → Commit & push to GitHub → Open pull request → Review & merge → Automatic deployment to website
+Tools you might use:
+
+GitHub (or GitLab, Bitbucket): Code hosting and collaboration
+Vercel, Netlify, GitHub Pages: Simple website deployment connected to GitHub
+CI/CD pipelines (GitHub Actions): Automate testing and deployment
